@@ -188,34 +188,34 @@ const Hero = () => {
           priority
           referrerPolicy="no-referrer"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent"></div>
+        <div className="absolute inset-0 bg-black/60"></div>
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 pt-20">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 pt-20 flex flex-col items-center text-center">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="max-w-2xl"
+           initial={{ opacity: 0, y: 30 }}
+           animate={{ opacity: 1, y: 0 }}
+           transition={{ duration: 0.8, delay: 0.2 }}
+           className="max-w-4xl flex flex-col items-center"
         >
-          <div className="flex items-center gap-3 mb-6">
-            <span className="px-3 py-1 bg-white/10 backdrop-blur-md border border-white/20 text-white text-[10px] uppercase tracking-[0.2em] rounded-full font-bold">
+          <div className="flex items-center gap-3 mb-8">
+            <span className="w-8 h-px bg-white/40"></span>
+            <span className="px-3 py-1 bg-white/10 backdrop-blur-md border border-white/20 text-white text-[10px] uppercase tracking-[0.3em] rounded-full font-bold">
               Villa La Angostura
             </span>
-            <span className="w-12 h-px bg-white/30"></span>
-            <span className="text-white/60 text-[10px] uppercase tracking-[0.2em]">Últimas Unidades</span>
+            <span className="w-8 h-px bg-white/40"></span>
           </div>
           
-          <h1 className="text-4xl sm:text-5xl md:text-8xl text-white font-serif leading-[1.1] md:leading-[0.9] mb-8 tracking-tighter">
+          <h1 className="text-5xl sm:text-6xl md:text-8xl text-white font-serif leading-[1.1] md:leading-[0.9] mb-8 tracking-tighter">
             Península Manzano, <br />
-            <span className="italic font-light text-stone-400">Tu lugar en el mundo</span>
+            <span className="italic font-light text-white">Tu lugar en el mundo</span>
           </h1>
           
-          <p className="text-lg md:text-xl text-white/70 font-sans font-light leading-relaxed mb-10 max-w-xl">
+          <p className="text-lg md:text-2xl text-white font-sans font-light leading-relaxed mb-12 max-w-3xl opacity-90">
             Descubrí la combinación de la calidez patagónica con el mayor lujo y comodidad que puedas encontrar. Un desarrollo exclusivo de solo 24 unidades frente al Nahuel Huapi.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center w-full">
             <a 
               href="#modulos" 
               className="px-10 py-5 bg-white text-evergreen rounded-full font-bold uppercase tracking-widest text-sm hover:translate-y-[-2px] transition-all flex items-center justify-center gap-3 shadow-xl shadow-black/20"
